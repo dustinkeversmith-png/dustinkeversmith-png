@@ -1,19 +1,14 @@
-![Dustin Kever-Smith Engineering Banner](./banner_github.png)
+### Dustin Kever-Smith
 
-# Dustin Kever-Smith
+Computer science senior at **Oregon State University** (graduating June 2027). I mostly write C++: fast, deterministic tools that read screens, analyze code and give AI agents safe access to software.
 
-**OSU CS Senior (ML, Graphics, Cloud) · Systems, Computer Graphics & Applied AI**
+**Featured**
+- **[dks](https://github.com/dustinkeversmith-png/dkspng-screen-ocr)**: zero-dependency C++17 screen OCR and LaTeX math reader. About 40 ms per 1080p screen on 8 threads, 1.4% character error on real web text.
+- **[refactor-flow](https://github.com/dustinkeversmith-png/refactor-flow)**: C++17 program graph for Python, Rust, TypeScript, JavaScript and C++, with reparse-verified edits. 313 automated checks.
+- **[macro-os](https://github.com/dustinkeversmith-png/dkspng-rs-parse-history-nav)**: Rust CLI with parse, context, navigation, history and watchdog engines on SQLite, with integration tests.
 
-Building zero-dependency C++17 vision/OCR engines, algebraic ML graphs, and parallel SIMD/GPU systems in Corvallis, OR.
+**Stack:** C++17 · Python · Rust · TypeScript · SQL · SIMD/OpenMP · Git · Linux · MCP
 
-### Featured Engineering Work
-| Project | Stack | Focus |
-| :--- | :--- | :--- |
-| **dks & ocr-latex** | C++17, AVX2/SSE2, LaTeX | Zero-dependency deterministic screen segmentation & spatial mathematical formula OCR |
-| **Combinometrics** | C++, Math, ML | Algebraic & geometric expression engine, topology operations, and matrix nodal ML graphs |
-| **CPPGL & simdomp-cpp** | C++, OpenGL, OpenMP, SIMD | Combinatorial graphics program builder & parallel SIMD/GPU algorithm benchmarks |
-| **cli-ide & pdf-parse** | C++, Python, FlatBuffers | Deterministic program synthesis/refactoring verification & high-speed PDF indexing |
+**Looking for:** internships and entry-level roles in C++, systems, developer tools and applied AI.
 
-- **Portfolio:** https://dustinkeversmith-png.github.io
-- **LinkedIn:** https://www.linkedin.com/in/dustin-kever-smith/
-- **X:** https://x.com/dustinks_dev
+[Portfolio](https://dustinkeversmith-png.github.io) · [LinkedIn](https://www.linkedin.com/in/dustin-kever-smith/) · [X](https://x.com/dustinks_dev) · dustinkeversmith+jobs@gmail.com
